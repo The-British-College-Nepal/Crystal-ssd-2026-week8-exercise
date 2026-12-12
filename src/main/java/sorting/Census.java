@@ -18,7 +18,6 @@ import java.util.List;
  * @author mdixon (adapted for SSD 2026 by Sudan Pudasaini)
  */
 public class Census {
-
     private final List<Person> people = new ArrayList<>();
 
     public void addPerson(Person person) {
