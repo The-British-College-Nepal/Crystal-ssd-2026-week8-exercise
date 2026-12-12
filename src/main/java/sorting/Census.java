@@ -61,15 +61,20 @@ public class Census {
     }
 
     public void sortOnAge() {
-        // Task 2: Implement later
+        // Sort people by age in ascending order
+        people.sort(Comparator.comparingInt(Person::getAge));
     }
 
     public void sortOnHeight() {
-        // Task 2: Implement later
+        // Sort people by height in ascending order
+        people.sort((p1, p2) ->
+                Integer.compare(p1.getHeight(), p2.getHeight()));
     }
 
     public void sortOnGender() {
-        // Task 2: Implement later
+        // Sort people by gender using Boolean.compare
+        people.sort((p1, p2) ->
+                Boolean.compare(p1.isMale(), p2.isMale()));
     }
 
     @Override
