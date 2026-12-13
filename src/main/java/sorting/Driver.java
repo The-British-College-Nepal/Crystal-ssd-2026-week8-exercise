@@ -1,13 +1,13 @@
+
 package sorting;
 
 /**
  * Driver class demonstrating Census sorting.
- *
- * @author mdixon (adapted for SSD 2026 by Sudan Pudasaini)
  */
 public class Driver {
 
     public static void main(String[] args) {
+
         Census c = new Census();
 
         c.addPerson(new Person(170, 40, true));
@@ -20,15 +20,19 @@ public class Driver {
         c.addPerson(new Person(162, 60, true));
         c.addPerson(new Person(174, 61, false));
 
+        System.out.println("Original Census:");
         System.out.println(c);
 
         c.sortOnAge();
+        System.out.println("Sorted by Age:");
         System.out.println(c);
 
         c.sortOnHeight();
+        System.out.println("Sorted by Height:");
         System.out.println(c);
 
         c.sortOnGender();
+        System.out.println("Sorted by Gender:");
         System.out.println(c);
     }
 }
